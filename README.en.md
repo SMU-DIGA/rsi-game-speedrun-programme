@@ -4,7 +4,7 @@
 
 ## How we got here, step by step
 
-- **[Sekiro: from the well to Gyoubu](https://SMU-DIGA.github.io/rsi-game-speedrun-programme/milestones/sekiro.html#en)** — Three weeks, twelve stages, 46 versions of the fight script: when each stage was reached, what went wrong and how it was fixed, and every kill of Gyoubu.
+- **[Sekiro: from the well to the Blazing Bull](https://SMU-DIGA.github.io/rsi-game-speedrun-programme/milestones/sekiro.html#en)** — Four weeks, eighteen stages: when each was reached, what went wrong and how it was fixed, including five kills of Gyoubu and three of the Blazing Bull.
 - **[Stardew Valley: Mines floor 1 → 120](https://SMU-DIGA.github.io/rsi-game-speedrun-programme/milestones/stardew.html#en)** — How each elevator floor was reached over 23 days: in-game date, real time, whether the LLM or the program placed the staircases, and every pitfall and fix on the way.
 
 ## Dispatches
