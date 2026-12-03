@@ -11,7 +11,7 @@
 
 **🔴 LIVE · On Air Now**
 
-- 🔴 **Minecraft**: from the world spawn into the End (about 1 world in 30), and **two Ender Dragon kills in one game from the world spawn** (eased start kit, no time limit); next: a higher rate, a stricter kit, and finally from nothing. _(since 12-02 09:40)_
+- 🔴 **Minecraft**: from the world spawn into the End (about 1 world in 30), and **three Ender Dragon kills in one game from the world spawn** (eased start kit, the third already with 32 bread; no time limit); next: a higher rate, a stricter kit, and finally from nothing. _(since 12-02 09:40)_
 - 🔴 **Sekiro**: the whole game from a new save (one game world) has **beaten Gyoubu Masataka Oniwa** and then **the Blazing Bull** behind the Ashina Castle gate (two more wins on 12-03 with an improved setup, 3 wins so far; making it reliable is next); on into Ashina Castle (live on Windows). _(since 12-03 11:47)_
 
 - **2026-12-03 11:47** **Sekiro: the bot beat the Blazing Bull a third time.** Run YJ10, with the same improved setup as the second win (a firecracker after a thrust lands, then walk in for the deathblow when the bull's bar is empty); the fight script now also closes the reward card and records the fight as won. The tactics are fixed rules written by the LLM; neither a person nor the LLM operated the game during the fight. Three wins so far; making it reliable is next.
