@@ -6,7 +6,7 @@
 
 ## 一步一步打到这里
 
-- **[只狼：从井底到火牛](https://SMU-DIGA.github.io/rsi-game-speedrun-programme/games/sekiro.html#road-h)** — 二十一站：每一站什么时候到的、遇到什么问题、怎么解决的，包括五次击败鬼庭刑部、六次击败火牛。
+- **[只狼：从井底到火牛](https://SMU-DIGA.github.io/rsi-game-speedrun-programme/milestones/sekiro.html#zh)** — 二十一站：每一站什么时候到的、遇到什么问题、怎么解决的，包括五次击败鬼庭刑部、六次击败火牛。
 - **[星露谷物语：矿井 1 → 120 层](https://SMU-DIGA.github.io/rsi-game-speedrun-programme/milestones/stardew.html#zh)** — 23 天里每个电梯层是怎么下去的：游戏里哪天、现实里什么时候、楼梯是 LLM 放的还是程序自己冲的，每一段踩过的坑和修复。
 
 ## 战报
