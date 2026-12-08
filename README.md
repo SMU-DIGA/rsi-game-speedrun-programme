@@ -152,7 +152,7 @@
 
 | 档 | 游戏 | 说明 | 分段 | 已通关 |
 |---|---|---|---|---|
-| 05 | 只狼：影逝二度 Sekiro: Shadows Die Twice | Windows 实时 | 21 | 20 |
+| 05 | 只狼：影逝二度 Sekiro: Shadows Die Twice | Windows 实时 | 23 | 22 |
 | 04 | 我的世界 Minecraft | 生存模式 | 12 | 8（平均通过率 82%） |
 | 03 | 星露谷物语 Stardew Valley | 1.6 · Windows 实时 | 30 | 30 |
 | 02 | 蔚蓝经典版 Celeste Classic | PICO-8 | 31 | 31（平均通过率 100%） |

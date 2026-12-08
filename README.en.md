@@ -150,7 +150,7 @@
 
 | Rung | Game | | Segments | Cleared |
 |---|---|---|---|---|
-| 05 | Sekiro: Shadows Die Twice | real time on Windows | 21 | 20 |
+| 05 | Sekiro: Shadows Die Twice | real time on Windows | 23 | 22 |
 | 04 | Minecraft | survival | 12 | 8 (average pass rate 82%) |
 | 03 | Stardew Valley | 1.6 · real time on Windows | 30 | 30 |
 | 02 | Celeste Classic | PICO-8 | 31 | 31 (average pass rate 100%) |
