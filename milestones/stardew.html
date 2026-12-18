@@ -150,6 +150,9 @@ code { font-family: ui-monospace, Consolas, monospace; font-size: .9em; backgrou
 .phase h3 small { font-family: var(--f-pix); font-size: 13px; color: var(--ink-dim); margin-left: 8px; }
 .phase ul { margin: 6px 0 0; padding-left: 1.2em; }
 .phase li { margin-bottom: 5px; }
+.phase ol { margin: 6px 0 0; padding-left: 1.5em; }
+.ir-more h3 { font-family: var(--f-display); font-size: 20px; margin: 0 0 10px; }
+.ir-more { margin-top: 18px; }
 .phase > div + div { border-top: 2px dashed rgba(122,84,50,.35); padding-top: 14px; }
 @media (max-width: 600px) { .gi-steps li { grid-template-columns: 1fr; } .phase, .gi-steps { padding: 16px; } }
 </style>
@@ -221,6 +224,12 @@ code { font-family: ui-monospace, Consolas, monospace; font-size: .9em; backgrou
 
   <section>
     <div class="sec-title"><h2 data-t="giH"></h2><p data-t="giSub"></p></div>
+    <div class="wed-pics">
+      <figure><img src="stardew/boat-all-materials.jpg" alt="" loading="lazy"><figcaption data-t="giPa"></figcaption></figure>
+      <figure><img src="stardew/geodes-2100g.jpg" alt="" loading="lazy"><figcaption data-t="giPb"></figcaption></figure>
+      <figure><img src="stardew/boat-sailing.jpg" alt="" loading="lazy"><figcaption data-t="giPc"></figcaption></figure>
+      <figure><img src="stardew/island-arrival.jpg" alt="" loading="lazy"><figcaption data-t="giPd"></figcaption></figure>
+    </div>
     <div class="frame gi-steps"><ol id="giSteps"></ol></div>
   </section>
 
@@ -232,10 +241,32 @@ code { font-family: ui-monospace, Consolas, monospace; font-size: .9em; backgrou
       <div class="hot"><div class="slot" data-icon="ore"></div><div><b data-t="ir3b"></b><span data-t="ir3"></span></div></div>
       <div class="hot"><div class="slot" data-icon="bar"></div><div><b data-t="ir4b"></b><span data-t="ir4"></span></div></div>
     </div>
+    <div class="wed-pics" style="margin-top:14px">
+      <figure><img src="stardew/iridium-node-zoom.jpg" alt="" loading="lazy"><figcaption data-t="irPa"></figcaption></figure>
+      <figure><img src="stardew/iridium-nodes-floor61.jpg" alt="" loading="lazy"><figcaption data-t="irPb"></figcaption></figure>
+      <figure><img src="stardew/chest-3-iridium-bars-floor68.jpg" alt="" loading="lazy"><figcaption data-t="irPc"></figcaption></figure>
+    </div>
     <div class="legend" id="irLegend"></div>
     <div class="frame dark chart-box"><svg id="irChart" viewBox="0 0 960 360" role="img"></svg></div>
     <p class="chart-note" data-t="irNote"></p>
     <div class="frame phase" id="irPhases" style="margin-top:18px"></div>
+  </section>
+
+  <section>
+    <div class="sec-title"><h2 data-t="irDH"></h2><p data-t="irDSub"></p></div>
+    <div class="frame open">
+      <div><h3 data-t="irIdA"></h3><ul data-t="irIdAl"></ul></div>
+      <div><h3 data-t="irIdB"></h3><ul data-t="irIdBl"></ul></div>
+      <div><h3 data-t="irIdC"></h3><ul data-t="irIdCl"></ul></div>
+    </div>
+    <div class="frame phase ir-more"><div><h3 data-t="irTurnH"></h3><ol data-t="irTurn"></ol></div></div>
+    <div class="frame open ir-more">
+      <div><h3 data-t="irMineH"></h3><ul data-t="irMine"></ul></div>
+      <div><h3 data-t="irStH"></h3><ul data-t="irSt"></ul></div>
+    </div>
+    <div class="frame gi-steps ir-more"><h3 data-t="irKoH"></h3><ol id="irKo"></ol></div>
+    <div class="frame gi-steps ir-more"><h3 data-t="irR61H"></h3><ol id="irR61"></ol></div>
+    <p class="src" data-t="giSrc" style="margin-top:14px"></p>
   </section>
 
   <section>
@@ -366,6 +397,32 @@ const T = {
         "成绩从 14 到 24、22。第 58、59 次都在凌晨 2 点晕倒（游戏自动存档），项目负责人要求“重新冲”。第 61 次：下午 5:10 到 58 层，晚上 9:50 到 68 层，17 个矿；68 层的宝箱里还有 3 根铱锭。项目负责人：“离开，回家存档。”"]],
       ["6. 炼锭", "第 28 年冬 12–14 · 12/18", [
         "宝箱的 3 根锭 + 17 矿 + 家里箱子里的 3 矿：熔炉 5 矿 1 锭，炼了 4 炉，一共 7 根。5 根交船锚，2 根留着（项目负责人：铱锭不卖）。"]]],
+    giPa: "冬 13 上午：船锚交上 5 根铱锭，“All materials have been found!”",
+    giPb: "冬 13 晚上：42 个晶球放进出货箱，到账 2,100g（够买 1,000g 的船票）",
+    giPc: "冬 14 上午 9:40：买票上船",
+    giPd: "10:00，岛上码头",
+    irPa: "61 层的两个铱矿（放大）：深色石头上嵌着青绿色和紫色晶体；左边和右下是普通石头",
+    irPb: "第 61 次，61 层，下午 6:30。农夫头顶举着的是楼梯（还剩 11 个）：程序就是靠这个固定的图样在截图里找到农夫。两个铱矿在他右下方",
+    irPc: "第 61 次，68 层的宝箱：“You received Iridium Bar x3!”",
+    irDH: "细说：怎么找到铱矿",
+    irDSub: "根据冲层脚本里的注释和记录整理；脚本原样保存在 <code>results/stardew-ginger-island/scripts/</code>",
+    irIdA: "第一步错了：认错了矿",
+    irIdAl: ["程序最早的识别规则：画面上一团偏亮的淡紫色晶体，旁边有深蓝色描边，就当作铱矿。这是按印象写的，没有先拿到一个确定的样本。", "按这条规则，程序常常“看到矿”、走过去挖，但挖的不是铱矿。几十次冲层都是这样。", "第 28 年秋 26（12/17）发现：拾取提示上写着名字的那块，才是真正的铱矿，样子和规则写的不一样。"],
+    irIdB: "改成认真正的铱矿",
+    irIdBl: ["样本是 45 层一张截图里真正的铱矿：深紫色的石头（颜色约 RGB 80,16,128）上嵌着青绿色的宝石（约 0,176,144 和 16,224,160）。", "新规则：先找青绿色的小块（至少 20 个像素），再看它周围 36 像素内有没有至少 250 个深紫色像素，两样都有才算一个矿。墙上的蓝灯偏蓝不偏绿，被排除掉。", "54 层一个暗角里的矿，宝石暗到约 (0,96,96)，新规则没认出来，由 LLM 直接操作补挖了 3 个；之后给暗处加了一条规则。", "用新规则回看以前存下的截图，又找出 7 个当时漏掉的矿。"],
+    irIdC: "学到的",
+    irIdCl: ["新目标先拿到一个确定的样本（拾取提示上有名字），再照着样本写识别，不要按印象里的颜色写。", "识别写好后，先在一批旧截图上跑一遍，看漏了几个、认错几个，再放进冲层。", "认错的旧规则留在 <code>irn_lilac.py</code>，新规则是 <code>irn.py</code>，两份都保存了。"],
+    irTurnH: "改打法之后（第 38–61 次），40 层以下每一层程序做的事",
+    irTurn: ["先确认还在洞里：左上角的层数框里没有数字，说明爬回了洞口大厅，马上停下。", "看血：低于 40% 先吃沙拉。", "看怪：金字塔层（看到木乃伊或幽灵）不打，直接放楼梯走；整层罩着紫色雾气（一群飞蛇）也直接走；500 像素内有飞蛇就边跑边砍：太近就按住反方向键跑开，进了挥剑范围就朝它点一下，一直在动，不站着打（项目负责人 12/16 的要求）。", "看矿：画面上有铱矿，就走过去用樱桃炸弹炸（见下面“挖矿”）。", "没有怪、血在 80% 以上、也不是金字塔层，就在这一层走一小圈：最多两轮，每轮约 10 秒。每走 0.35 秒看一次屏幕，看到矿、往下的梯子或洞就停；走不动先用镐敲前面那块石头，两次走不动就换方向，优先亮着的地面最多的一边；一掉血就停。", "下楼：有梯子走梯子，有洞就跳（一次能往下掉好几层），都没有才放一个楼梯。", "走之前再看一次：怪还在旁边就先下楼；血低于 45% 先下楼再吃；低于 90% 吃到 92% 左右。每层存一张截图（页面上的视频就是这些截图）。", "外面一层循环一层接一层地跑；到了设定的钟点、楼梯用完、血低、或者画面看不懂，就停下来，由 LLM 看截图决定下一步。"],
+    irMineH: "挖矿：从镐到樱桃炸弹",
+    irMine: ["铜镐敲一个铱矿要 12 下以上，折合 15–40 游戏分钟，中间常被飞蛇打断。第 46 次有两个矿，一个被石头挡着走不过去，一个没敲完就超时，都丢了。", "12/18 改成炸：走到矿旁一格以内，在自己脚下放一颗樱桃炸弹，往反方向跑开，等约 2 秒爆炸，再走回来捡掉落的矿；一颗常能炸开两个矿。走不到矿边时也在脚下放一颗，把挡路的石头炸开。", "怎么判断跑开了：镜头跟着农夫走，农夫在屏幕上的位置几乎不变，按位置判断会误以为“没动”。有一次程序因此在爆炸范围里来回走，被打晕。改成看整幅画面滚动了多少。", "怎么找农夫：选中楼梯那一格时，农夫把楼梯举在头顶，这个图样是固定的，程序用它在截图里定位农夫，再算矿在他哪一边、多远。"],
+    irStH: "楼梯为什么不够用",
+    irSt: ["50 个楼梯只够到 46–53 层；第 54 次 46 个楼梯只走了 39 层。逐个查出浪费的原因并修掉：", "放下的楼梯被鼠标挡住，截图里看不出放没放，就又放一个。→ 先把鼠标移开再截两帧对比，看到楼梯真的出现才右键下楼。", "48 层旁边一只史莱姆在动，被当成“楼梯放好了”。→ 只看点击那一格附近的变化。", "到新一层时，头顶来时的梯子被认成往下的梯子，一走就回到洞口大厅（19 层）；站在那个梯子正下方吃东西按 x 也会爬回去（第 46 次）。→ 农夫上方不再找梯子；吃完先等挥剑动作结束、转身朝下。", "左键误放：12/18 有一次 25 层用了 30 个楼梯。→ 只有放楼梯的脚本能在选中楼梯格时点左键，其他点击一律拦下并记录。", "项目负责人：“一层不要浪费多个梯子”。→ 放好的楼梯只重试走下去，不再放第二个。", "快用完时（12/17 在 63 层只剩 7 个）先往石堆里扔樱桃炸弹找梯子和洞，找不到才用楼梯。", "修完之后大约一层一个楼梯。"],
+    irKoH: "几次被打晕，和之后改了什么",
+    irKo: [["第 33 次", "12/16", "楼梯用完了", "程序还在一遍遍试着放楼梯，飞蛇一直在打。→ 先看快捷栏第 1 格（楼梯）是不是空了，空了就停。"], ["第 35 次 · 32 层", "12/16", "紫雾", "整层罩着紫蓝色的雾，是一大群飞蛇，农夫又在死胡同里，约 2 秒血从 74% 掉到 29%。→ 看到紫雾立刻下楼。"], ["53 层", "12/16", "血低还在打", "血 48% 还在和飞蛇打，旁边别的怪也在打。→ 打架脚本血低于设定值就停，先离开。"], ["12 层", "12/17", "游戏没暂停", "一回合放楼梯失败，脚本约 50 秒没有把游戏暂停，怪把农夫打到 0。→ 放楼梯脚本加看门狗：每帧看血和用时，血低或太久立刻暂停。"], ["9 层", "12/17", "先吃还是先走", "血只剩 10%，飞蛇贴身，脚本还在先试着放楼梯。→ 血低于 40% 立刻吃。"], ["金字塔层", "12/17", "低血找矿", "在金字塔层、血不高时还在走圈找矿。→ 金字塔层或血低于 80% 不找。"], ["第 51 次 · 9 层", "12/17", "逃跑失败", "木乃伊层的“直接放楼梯走”没成功，游戏没暂停，被木乃伊打晕。→ 逃跑失败就马上再放一次楼梯。"], ["第 58、59 次", "12/18", "过了凌晨 2 点", "冲层循环一直跑过了凌晨 2 点，农夫晕倒，游戏自动存档。→ 到设定的钟点循环就停。"], ["炸矿时", "12/18", "在爆炸里来回走", "放好炸弹后按农夫的屏幕位置判断“没跑开”，结果在爆炸范围里来回走。→ 改看画面滚动量。"], ["第 60 次", "12/18", "低血挖矿", "血 46% 时又去挖矿，被打晕。→ 挖矿前先吃到 95%。"]],
+    irR61H: "第 61 次：从洞口到回家（第 28 年冬 11）",
+    irR61: [["中午", "1 → 30 层", "楼梯冲层", "前面的层不停，直接放楼梯往下。"], ["下午 5:10", "58 层", "边走边找", "40 层左右以后，每层按上面的步骤走一小圈，看到矿就炸。"], ["下午 6:30", "61 层", "两个矿", "就是上面那张图：农夫右下方的两个铱矿，还剩 11 个楼梯。"], ["晚上 9:50", "68 层", "宝箱", "宝箱里 3 根铱锭。这时包里 17 个铱矿。项目负责人：“离开，回家存档。”从上梯离开骷髅洞。"], ["冬 12–14", "家里", "炼锭，修船，上岛", "17 矿 + 家里箱子里 3 矿 = 20 矿，熔炉 5 矿 1 锭炼出 4 根，加宝箱 3 根共 7 根；5 根交船锚，2 根留着。冬 14 上午 10:00 到岛上。"]],
+    giSrc: "视频（33 秒：第 61 次每层一张截图，接 68 层宝箱、交船锚、坐船上岛）、截图和冲层脚本：<a href='https://github.com/SMU-DIGA/RSI-Game-Speedrun/tree/stardew-mines/results/stardew-ginger-island'>results/stardew-ginger-island</a>（<code>stardew-mines</code> 分支）。炼锭、修船的过程没有录像，只有截图。",
     giLH: "姜岛这条线的心得",
     giB: "遇到并解决的",
     giBl: ["售票机、船锚、熔炉、矿车右键都没反应：站到相邻一格、朝向它、按动作键 x。",
@@ -505,6 +562,32 @@ const T = {
         "Hauls went 14, 24, 22. Runs 58 and 59 both passed out at 2 am (the game saves), and the project lead asked to retry. Run 61: floor 58 at 5:10 pm, floor 68 at 9:50 pm, 17 ore, and a chest on floor 68 held 3 iridium bars. The project lead: “leave, go home and save.”"]],
       ["6. Smelting", "Winter 12–14, Y28 · Dec 18", [
         "3 bars from the chest + 17 ore + 3 ore from a house chest: 5 ore per bar, four furnace batches, 7 bars in all. 5 went to the anchor, 2 are kept (the project lead: never sell iridium)."]]],
+    giPa: "Winter 13 morning: 5 iridium bars into the anchor, “All materials have been found!”",
+    giPb: "Winter 13 night: 42 geodes in the shipping bin, 2,100g (enough for the 1,000g ticket)",
+    giPc: "Winter 14, 9:40 am: ticket bought, on the boat",
+    giPd: "10:00, the island dock",
+    irPa: "The two iridium nodes on floor 61 (zoomed): teal and purple crystals set in dark rock; the rocks to the left and lower right are plain stone",
+    irPb: "Run 61, floor 61, 6:30 pm. The farmer holds a staircase overhead (11 left): the program finds the farmer in a screenshot by this fixed picture. The two nodes are to his lower right",
+    irPc: "Run 61, the chest on floor 68: “You received Iridium Bar x3!”",
+    irDH: "In detail: how the iridium was found",
+    irDSub: "Put together from the comments and logs in the dash scripts, which are kept as they were in <code>results/stardew-ginger-island/scripts/</code>",
+    irIdA: "The first mistake: the wrong ore",
+    irIdAl: ["The program's first rule: a blob of bright pale-purple crystal with a dark navy outline nearby counts as iridium. It was written from memory, without a confirmed sample first.", "With that rule the program often “saw a node”, walked over and mined it, but it was not iridium. Dozens of dashes went that way.", "Found on Fall 26 Y28 (Dec 17): the rock whose pickup banner names it is the real iridium node, and it does not look like the rule."],
+    irIdB: "Detecting the real node",
+    irIdBl: ["The sample is a real node in a floor-45 screenshot: dark purple rock (about RGB 80,16,128) set with teal gems (about 0,176,144 and 16,224,160).", "New rule: find a small teal blob (at least 20 pixels), then require at least 250 dark-purple pixels within 36 pixels of it; only both together count as a node. The blue wall lamps are bluer than green and are excluded.", "A node in a dark corner of floor 54, its gems as dim as (0,96,96), was missed by the new rule; the LLM mined 3 ore there by operating the game directly, and a rule for dark spots was added.", "Run over the screenshots saved earlier, the new rule found 7 more nodes that had been missed at the time."],
+    irIdC: "What we learned",
+    irIdCl: ["For a new target, first get one confirmed sample (its pickup banner gives the name), then write the detector from that sample, not from a remembered colour.", "Once a detector is written, run it on a batch of old screenshots and count misses and false hits before it goes into a dash.", "The wrong old rule is kept as <code>irn_lilac.py</code>, the new one is <code>irn.py</code>."],
+    irTurnH: "After the change of method (runs 38–61): what the program does on each floor below about 40",
+    irTurn: ["Check it is still in the cavern: no digits in the floor box at the top left means it climbed back to the lobby; stop at once.", "Check health: below 40%, eat a salad first.", "Check monsters: on a pyramid floor (a mummy or ghost in view), no fighting, place a staircase and leave; a floor under purple haze (a serpent swarm) is left at once too; a serpent within 500 pixels is fought on the run: too close, hold the keys away from it; within sword reach, click at it; always moving, never standing to fight (the project lead's rule, Dec 16).", "Check for ore: an iridium node on screen is walked to and bombed (see “Mining” below).", "No monster, health above 80% and not a pyramid floor: walk a short loop of the floor, at most two rounds of about 10 s. The screen is read every 0.35 s; stop at a node, a down ladder or a shaft; if blocked, hit the rock ahead with the pickaxe; blocked twice, turn, preferring the side with the most lit floor; stop on any health loss.", "Go down: take a ladder if there is one, jump into a shaft if there is one (it can drop several floors), and only otherwise place one staircase.", "Before leaving, look once more: a monster still next to the farmer means go down first; below 45% health, go down and then eat; below 90%, eat to about 92%. One screenshot is saved per floor (the video on this page is made of them).", "An outer loop runs floor after floor; at the set clock time, when staircases run out, at low health or on a screen it cannot read, it stops and the LLM looks at the screenshot to decide the next step."],
+    irMineH: "Mining: from pickaxe to cherry bombs",
+    irMine: ["The copper pickaxe needs 12+ hits per iridium node, 15–40 in-game minutes, often cut off by serpents. On run 46 two nodes were lost: one behind a rock the farmer could not get past, one timed out half mined.", "Changed on Dec 18 to bombing: walk to within one tile of the node, drop a cherry bomb on the farmer's own tile, run the other way, wait about 2 s for the blast, walk back and pick up the ore; one bomb often opens two nodes. When the node cannot be reached, a bomb at the farmer's feet clears the rocks in the way.", "Did it get away? The camera follows the farmer, so his position on screen hardly changes and a position check reads “did not move”. Once the program walked back and forth inside the blast because of that and was knocked out. It now measures how far the whole picture scrolled.", "Finding the farmer: with the staircase slot selected the farmer holds a staircase overhead, a fixed picture; the program locates the farmer by it, then works out which way and how far the node is."],
+    irStH: "Why the staircases ran short",
+    irSt: ["50 staircases lasted only to floors 46–53; on run 54, 46 staircases covered only 39 floors. The causes, found and fixed one by one:", "The mouse covered the staircase just placed, the screenshot did not show it, and a second one was placed. → Move the mouse away, compare two frames, and only descend once the staircase is really there.", "On floor 48 a slime moving nearby read as “staircase placed”. → Only look for changes near the clicked tile.", "On a new floor the arrival ladder overhead was taken for a ladder down and led back to the lobby (floor 19); eating right under that ladder with x climbs it too (run 46). → No ladder search above the farmer; after eating, wait for the swing to end and face down.", "Stray left clicks: once on Dec 18, 25 floors used 30 staircases. → Only the staircase script may left-click while the staircase slot is selected; every other click is blocked and logged.", "The project lead: “don't waste several staircases on one floor”. → A placed staircase is retried, never a second one placed.", "Running low (7 left on floor 63, Dec 17): cherry bombs into rock clusters first to uncover ladders and shafts, a staircase only if that fails.", "After the fixes: about one staircase per floor."],
+    irKoH: "The knock-outs, and what changed after each",
+    irKo: [["Run 33", "Dec 16", "Out of staircases", "The program kept trying to place staircases while a serpent kept hitting. → Check whether hotbar slot 1 (staircases) is empty; stop if so."], ["Run 35 · floor 32", "Dec 16", "Purple haze", "The whole floor under purple-blue haze, a big serpent swarm, the farmer in a dead end: 74% to 29% health in about 2 s. → Leave at once on haze."], ["Floor 53", "Dec 16", "Fighting at low health", "Still fighting a serpent at 48% while other monsters joined in. → The fight script stops below a set health and leaves."], ["Floor 12", "Dec 17", "Game left running", "A staircase turn failed and the script left the game unpaused for about 50 s; a monster beat the farmer to 0. → A watchdog in the staircase script: health and elapsed time checked every frame, pause at once when low or slow."], ["Floor 9", "Dec 17", "Eat or leave first?", "10% health, a serpent on the farmer, and the script tried a staircase first. → Below 40%, eat at once."], ["Pyramid floor", "Dec 17", "Searching at low health", "Walking the floor for ore on a pyramid floor with low health. → No search on pyramid floors or below 80%."], ["Run 51 · floor 9", "Dec 17", "Failed escape", "The “staircase and leave” on a mummy floor failed and the game was left running; the mummy won. → A failed escape places another staircase at once."], ["Runs 58, 59", "Dec 18", "Past 2 am", "The dash loop ran on past 2 am; the farmer passed out and the game autosaved. → The loop stops at a set clock time."], ["Bombing", "Dec 18", "Pacing in the blast", "After dropping a bomb, the on-screen position said “did not get away” and the farmer paced inside the blast. → Use the scroll of the whole picture."], ["Run 60", "Dec 18", "Mining at low health", "Went to mine a node at 46% and was knocked out. → Eat to 95% before mining."]],
+    irR61H: "Run 61: from the cavern entrance to home (Winter 11, Y28)",
+    irR61: [["Noon", "floors 1 → 30", "Staircase dash", "No stops on the early floors, staircases straight down."], ["5:10 pm", "floor 58", "Search as it goes", "From about floor 40 on, each floor gets the short loop above; nodes are bombed."], ["6:30 pm", "floor 61", "Two nodes", "The picture above: two iridium nodes to the farmer's lower right, 11 staircases left."], ["9:50 pm", "floor 68", "The chest", "3 iridium bars in a chest, 17 iridium ore in the pack. The project lead: “leave, go home and save.” Out by the up-ladder."], ["Winter 12–14", "home", "Smelt, repair, sail", "17 ore + 3 from the chest at home = 20 ore, 5 ore per bar in the furnace gives 4 bars, plus the chest's 3 = 7; 5 into the anchor, 2 kept. On the island at 10:00 on Winter 14."]],
+    giSrc: "Video (33 s: one screenshot per floor of run 61, then the floor-68 chest, the anchor and the boat trip), screenshots and the dash scripts: <a href='https://github.com/SMU-DIGA/RSI-Game-Speedrun/tree/stardew-mines/results/stardew-ginger-island'>results/stardew-ginger-island</a> (branch <code>stardew-mines</code>). Smelting and the boat repair were not recorded on video, only in screenshots.",
     giLH: "Lessons from the island line",
     giB: "Problems found and fixed",
     giBl: ["Ticket machine, anchor, furnace, minecart ignored right-clicks: stand on the next tile, face it, press the action key x.",
@@ -710,6 +793,8 @@ const IR = [[18,0,"ko"],[19,20,"ko"],[20,null,"ko"],[21,5,"ko"],[22,null,"ko"],[
 const IRC = {ko: "var(--lava)", rl: "var(--early)", keep: "var(--gold)", na: "#8a7a68"};
 function drawIr(L_, lang) {
   document.getElementById("giSteps").innerHTML = L_.giSteps.map(([g, r, h, t]) =>
+    `<li><div class="when">${g}<small>${r}</small></div><div class="what"><b>${h}</b>${t}</div></li>`).join("");
+  for (const id of ["irKo", "irR61"]) document.getElementById(id).innerHTML = L_[id].map(([g, r, h, t]) =>
     `<li><div class="when">${g}<small>${r}</small></div><div class="what"><b>${h}</b>${t}</div></li>`).join("");
   document.getElementById("irPhases").innerHTML = L_.irPh.map(([h, w, l]) =>
     `<div><h3>${h}<small>${w}</small></h3><ul>${l.map(x => `<li>${x}</li>`).join("")}</ul></div>`).join("");
