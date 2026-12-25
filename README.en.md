@@ -11,6 +11,7 @@
 
 **🔴 LIVE · On Air Now**
 
+- 🔴 **Minecraft**: the second practice game of the day killed the Ender Dragon, this one with 0 deaths: from near the stronghold it found the portal by itself, cleared all 10 crystals and won with 3 beds and an iron sword (about 62 min). Start, kit and eyes of ender were given, so it is not a run from nothing. Of the whole games from an empty inventory, 4 entered the Nether today with 0 deaths; none has reached a fortress or the End yet. _(since 12-25 15:52)_
 - 🔴 **Minecraft**: a practice game played from near the stronghold until the dragon was dead: it found the portal by itself, cleared all 10 crystals, died once, came back and killed the Ender Dragon with an iron sword (about 83 min). Start, kit and eyes of ender were given, so it is not a run from nothing. Of the whole games from an empty inventory, 2 have entered the Nether with 0 deaths; none has reached the End yet. _(since 12-25 13:12)_
 
 - **2026-12-24 17:00** **Minecraft: the dragon stage passed its judged set.** One version on unseen worlds, with a kit, starting on entering the End: 4 wins and 2 losses in 6 games, exactly the bar of at least 4 wins. Three of the 4 wins cost no life; they took about 21–38 minutes. With "find the portal and enter the End", 2 of the 6 stages have now passed. The dragon from an empty inventory is not done yet; ender pearls and blaze rods remain the hardest. Every stage is on <a href="https://SMU-DIGA.github.io/rsi-game-speedrun-programme/en/games/minecraft.html">the Minecraft page</a>.
