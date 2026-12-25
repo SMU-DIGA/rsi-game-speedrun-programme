@@ -11,7 +11,7 @@
 
 **🔴 LIVE · On Air Now**
 
-- 🔴 **Minecraft**: 5 whole games from an empty inventory to the dragon are running. The farthest so far reached a Nether fortress; none has a blaze rod yet. _(since 12-25 20:30)_
+- 🔴 **Minecraft**: 6 whole games from an empty inventory to the dragon are running. The farthest so far reached a Nether fortress; none has a blaze rod yet. _(since 12-25 20:30)_
 
 - **2026-12-25 20:30** **Minecraft: 3 whole games from an empty inventory found a Nether fortress today.** In all, 15 such games entered the Nether today; none has a blaze rod yet. In practice with a kit, two games played on from near the stronghold until the Ender Dragon was dead, the second with 0 deaths. The ladder row now follows the real route in 13 cells: Stronghold, The End and Dragon used to say done, which was achieved with a kit and before the game's randomness was put back to vanilla; they now show the latest stage tests. More on <a href="https://SMU-DIGA.github.io/rsi-game-speedrun-programme/en/games/minecraft.html">the Minecraft page</a>.
 - **2026-12-24 17:00** **Minecraft: the dragon stage passed its judged set.** One version on unseen worlds, with a kit, starting on entering the End: 4 wins and 2 losses in 6 games, exactly the bar of at least 4 wins. Three of the 4 wins cost no life; they took about 21–38 minutes. With "find the portal and enter the End", 2 of the 6 stages have now passed. The dragon from an empty inventory is not done yet; ender pearls and blaze rods remain the hardest. Every stage is on <a href="https://SMU-DIGA.github.io/rsi-game-speedrun-programme/en/games/minecraft.html">the Minecraft page</a>.
