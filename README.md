@@ -19,15 +19,15 @@ An LLM writes a program that plays a game from the screen with keyboard and mous
 
 ## Latest
 
-- 🔴 **Minecraft**: 5 whole games from an empty inventory to the dragon are running; 3 of them have been in the Nether. The farthest so far stood beside a blaze spawner; none has a blaze rod yet. _(live since 12-26 11:00)_
+- 🔴 **Minecraft**: 5 whole games from an empty inventory to the dragon are running; 3 of them have been in the Nether. One of them held 7 blaze rods (the step of naming the spawner was played by the LLM directly), died on the way home and dropped them in the Nether; it is gearing up to go back. _(live since 12-27 00:30)_
+- **2026-12-27** Minecraft: the first blaze rods in a whole game from an empty inventory, 7 of them, then lost in a death on the way home.
 - **2026-12-26** Sekiro: Genichiro Ashina is beaten a third time, the closest of the three wins.
 - **2026-12-26** Sekiro: Genichiro Ashina is beaten a second time, and this time the Wolf never dies.
 - **2026-12-26** Stardew Valley: the program alone reached volcano floor 10 on five days in a row.
 - **2026-12-26** Sekiro: Genichiro Ashina is defeated.
 - **2026-12-26** Minecraft: three practice games came home alive with 7 or more blaze rods.
-- **2026-12-25** Minecraft: third Ender Dragon kill of the day in practice.
 
-All 141 dispatches, per-level results and recordings: [the ladder site](https://SMU-DIGA.github.io/rsi-game-speedrun-programme/en/).
+All 142 dispatches, per-level results and recordings: [the ladder site](https://SMU-DIGA.github.io/rsi-game-speedrun-programme/en/).
 
 ## What is here
 
