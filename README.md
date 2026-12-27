@@ -19,7 +19,7 @@ An LLM writes a program that plays a game from the screen with keyboard and mous
 
 ## Latest
 
-- 🔴 **Minecraft**: the main whole game from an empty inventory (2 deaths so far) now has 12 blaze rods and 2 ender pearls in a chest. 2 of the rods came from the script's own trap, the rest were won by the LLM playing directly; ender pearls are next. 3 more games are parked. Where the script is stuck, the LLM plays that segment directly; a clear made this way counts as LLM-assisted and will then be replayed from nothing by the program alone. _(live since 12-27 16:31)_
+- 🔴 **Minecraft**: the main whole game from an empty inventory (3 deaths so far) has 12 blaze rods and 2 ender pearls in a chest in the Nether. The third death came in the script's own ender pearl stage (it went into the Nether with no food and less than full health, and won no pearl). After the respawn at half a heart, the LLM played directly: back to full health, an iron sword and iron armour; now back to the Nether for the ender pearls (about 12 needed). 3 more games are parked. Where the script is stuck, the LLM plays that segment directly; a clear made this way counts as LLM-assisted and will then be replayed from nothing by the program alone. _(live since 12-27 20:13)_
 - **2026-12-27** Sekiro: Genichiro Ashina beaten 11 times by Dec 27.
 - **2026-12-27** Minecraft: the first blaze rods in a whole game from an empty inventory, 7 of them, then lost in a death on the way home.
 - **2026-12-26** Sekiro: Genichiro Ashina is beaten a third time, the closest of the three wins.
