@@ -19,7 +19,7 @@ An LLM writes a program that plays a game from the screen with keyboard and mous
 
 ## Latest
 
-- 🔴 **Minecraft**: 5 whole games from an empty inventory to the dragon are running; 3 of them have been in the Nether. One of them held 7 blaze rods (the step of naming the spawner was played by the LLM directly), died on the way home and dropped them in the Nether; it is gearing up to go back. _(live since 12-27 00:30)_
+- 🔴 **Minecraft**: 4 whole games from an empty inventory to the dragon are going on (2 of them parked); none holds a blaze rod now. The game that held 7 blaze rods lost them in a death on the way home and has since ended. Where the script is stuck, the LLM plays that segment directly and hands the game back; a clear made this way counts as LLM-assisted and will then be replayed from nothing by the program alone. _(live since 12-27 11:40)_
 - **2026-12-27** Minecraft: the first blaze rods in a whole game from an empty inventory, 7 of them, then lost in a death on the way home.
 - **2026-12-26** Sekiro: Genichiro Ashina is beaten a third time, the closest of the three wins.
 - **2026-12-26** Sekiro: Genichiro Ashina is beaten a second time, and this time the Wolf never dies.
