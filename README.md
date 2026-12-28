@@ -12,22 +12,22 @@ An LLM writes a program that plays a game from the screen with keyboard and mous
 | Rung | Game | | Segments | Cleared |
 |---|---|---|---|---|
 | 05 | Sekiro: Shadows Die Twice | real time on Windows | 29 | 28 |
-| 04 | Minecraft | survival | 13 | 7 (dragon from nothing: not yet) |
+| 04 | Minecraft | survival | 13 | 7 (dragon from nothing: once, with help from the LLM) |
 | 03 | Stardew Valley | 1.6 · real time on Windows | 31 | 31 |
 | 02 | Celeste Classic | PICO-8 | 31 | 31 (average pass rate 100%) |
 | 01 | Super Mario Bros. | NES | 32 | 32 (average pass rate 77%) |
 
 ## Latest
 
-- 🔴 **Minecraft**: the main whole game from an empty inventory (5 deaths so far, 26.2 of 48 game-hours) **has entered the End** and is now working on the end crystals and the dragon, which is not dead yet. The latest stretch (finding the portal room, water and food, the 12 eyes of ender, the step into the portal) was played by the LLM directly; in the End the dragon script plays by itself, and the LLM steps in if it gets stuck. The respawn point is beside the portal, so after a death he can go in again with a spare kit. A clear made this way counts as LLM-assisted and will then be replayed from nothing by the program alone. _(live since 12-28 14:20)_
+- 🔴 **Minecraft**: two whole games **played by the program alone** are running, both from an empty inventory. The LLM does not operate them; only the program is updated on the way. One has 0 deaths, the other 1; both have been in the Nether, neither has blaze rods yet. The goal is for the program alone to clear several games in a row. _(live since 12-28 17:55)_
+- **2026-12-28** Minecraft: the first game from an empty inventory to a dead Ender Dragon, with help from the LLM.
 - **2026-12-28** Sekiro: into the Gun Fort, and the Long-arm Centipede Giraffe beaten twice in a row without a death.
 - **2026-12-28** Sekiro: the Folding Screen Monkeys caught, the Mortal Blade received.
 - **2026-12-27** Sekiro: the Armored Warrior is beaten, kicked off the bridge.
 - **2026-12-27** Sekiro: Genichiro Ashina beaten 11 times by Dec 27.
 - **2026-12-27** Minecraft: the first blaze rods in a whole game from an empty inventory, 7 of them, then lost in a death on the way home.
-- **2026-12-26** Sekiro: Genichiro Ashina is beaten a third time, the closest of the three wins.
 
-All 146 dispatches, per-level results and recordings: [the ladder site](https://SMU-DIGA.github.io/rsi-game-speedrun-programme/en/).
+All 147 dispatches, per-level results and recordings: [the ladder site](https://SMU-DIGA.github.io/rsi-game-speedrun-programme/en/).
 
 ## What is here
 
