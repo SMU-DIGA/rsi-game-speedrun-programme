@@ -11,7 +11,7 @@ An LLM writes a program that plays a game from the screen with keyboard and mous
 
 | Rung | Game | | Segments | Cleared |
 |---|---|---|---|---|
-| 05 | Sekiro: Shadows Die Twice | real time on Windows | 30 | 29 |
+| 05 | Sekiro: Shadows Die Twice | real time on Windows | 31 | 30 |
 | 04 | Minecraft | survival | 13 | 7 (dragon from nothing: once, with help from the LLM) |
 | 03 | Stardew Valley | 1.6 · real time on Windows | 31 | 31 |
 | 02 | Celeste Classic | PICO-8 | 31 | 31 (average pass rate 100%) |
@@ -20,14 +20,14 @@ An LLM writes a program that plays a game from the screen with keyboard and mous
 ## Latest
 
 - 🔴 **Minecraft**: several whole games **played by the program alone** are running side by side (four at the moment), all from an empty inventory. The LLM does not operate them; only the program is updated on the way. None has a blaze rod yet; single pieces are tested in practice games beside them. The goal is for the program alone to clear several games in a row. _(live since 12-28 17:55)_
+- **2026-12-28** Sekiro: Mist Noble killed.
 - **2026-12-28** Sekiro: Snake Eyes Shirahagi beaten in 46 s without a death.
 - **2026-12-28** Minecraft: the first game from an empty inventory to a dead Ender Dragon, with help from the LLM.
 - **2026-12-28** Sekiro: into the Gun Fort, and the Long-arm Centipede Giraffe beaten twice in a row without a death.
 - **2026-12-28** Sekiro: the Folding Screen Monkeys caught, the Mortal Blade received.
 - **2026-12-27** Sekiro: the Armored Warrior is beaten, kicked off the bridge.
-- **2026-12-27** Sekiro: Genichiro Ashina beaten 11 times by Dec 27.
 
-All 148 dispatches, per-level results and recordings: [the ladder site](https://SMU-DIGA.github.io/rsi-game-speedrun-programme/en/).
+All 149 dispatches, per-level results and recordings: [the ladder site](https://SMU-DIGA.github.io/rsi-game-speedrun-programme/en/).
 
 ## What is here
 
