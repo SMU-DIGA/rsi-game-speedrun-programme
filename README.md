@@ -11,7 +11,7 @@ An LLM writes a program that plays a game from the screen with keyboard and mous
 
 | Rung | Game | | Segments | Cleared |
 |---|---|---|---|---|
-| 05 | Sekiro: Shadows Die Twice | real time on Windows | 31 | 30 |
+| 05 | Sekiro: Shadows Die Twice | real time on Windows | 32 | 31 |
 | 04 | Minecraft | survival | 13 | 7 (dragon from nothing: once, with help from the LLM) |
 | 03 | Stardew Valley | 1.6 · real time on Windows | 31 | 31 |
 | 02 | Celeste Classic | PICO-8 | 31 | 31 (average pass rate 100%) |
@@ -19,15 +19,15 @@ An LLM writes a program that plays a game from the screen with keyboard and mous
 
 ## Latest
 
-- 🔴 **Minecraft**: several whole games **played by the program alone** are running side by side (four at the moment), all from an empty inventory. The LLM does not operate them; only the program is updated on the way. None has a blaze rod yet; single pieces are tested in practice games beside them. The goal is for the program alone to clear several games in a row. _(live since 12-28 17:55)_
+- 🔴 **Minecraft**: eight whole games **played by the program alone** are running side by side, all from an empty inventory; the LLM does not operate them. Three of them are the judged test, three in a row, started on Dec 29 at 07:20: unseen worlds, a frozen program, no updates on the way, and every result will be published. The other five are practice, where the program is updated when a problem turns up; in one of them the program got 7 blaze rods by itself and stored them back in the Overworld. None has an ender pearl yet. _(live since 12-29 07:20)_
+- **2026-12-29** Sekiro: the Corrupted Monk's illusion in Mibu Village beaten in the thirty-second fight.
+- **2026-12-29** Stardew Valley: one version of the program reached volcano floor 10 on three new days in a row, one of them on the first try.
 - **2026-12-28** Sekiro: Mist Noble killed.
 - **2026-12-28** Sekiro: Snake Eyes Shirahagi beaten in 46 s without a death.
 - **2026-12-28** Minecraft: the first game from an empty inventory to a dead Ender Dragon, with help from the LLM.
 - **2026-12-28** Sekiro: into the Gun Fort, and the Long-arm Centipede Giraffe beaten twice in a row without a death.
-- **2026-12-28** Sekiro: the Folding Screen Monkeys caught, the Mortal Blade received.
-- **2026-12-27** Sekiro: the Armored Warrior is beaten, kicked off the bridge.
 
-All 149 dispatches, per-level results and recordings: [the ladder site](https://SMU-DIGA.github.io/rsi-game-speedrun-programme/en/).
+All 151 dispatches, per-level results and recordings: [the ladder site](https://SMU-DIGA.github.io/rsi-game-speedrun-programme/en/).
 
 ## What is here
 
