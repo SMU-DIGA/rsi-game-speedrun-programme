@@ -19,15 +19,15 @@ An LLM writes a program that plays a game from the screen with keyboard and mous
 
 ## Latest
 
-- 🔴 **Minecraft**: eight whole games **played by the program alone** are running side by side, all from an empty inventory; the LLM does not operate them. Three of them are the judged test, three in a row, started on Dec 29 at 07:20: unseen worlds, a frozen program, no updates on the way, and every result will be published. The other five are practice, where the program is updated when a problem turns up; in one of them the program got 7 blaze rods by itself and stored them back in the Overworld. None has an ender pearl yet. _(live since 12-29 07:20)_
+- 🔴 **Minecraft**: the first test of three games in a row **was not passed**. Two of the three did not clear and were stopped after 32 and 37 in-game hours, with 16 and 21 deaths; the third is still running, for the record only. Three practice games also run, all from an empty inventory, and the program is updated when a problem turns up. In two of them the LLM led the player directly for a stretch when it was stuck, so those two do not count as the program alone. _(live since 12-30 21:15)_
+- **2026-12-30** Stardew Valley: in the first practice save for the Mines speedrun the program reached floor 50.
+- **2026-12-30** Minecraft: the first test of three games in a row was not passed.
 - **2026-12-29** Stardew Valley: one version of the program reached volcano floor 10 on five new days in a row.
 - **2026-12-29** Sekiro: the Corrupted Monk's illusion in Mibu Village beaten in the thirty-second fight.
 - **2026-12-29** Stardew Valley: one version of the program reached volcano floor 10 on three new days in a row, one of them on the first try.
 - **2026-12-28** Sekiro: Mist Noble killed.
-- **2026-12-28** Sekiro: Snake Eyes Shirahagi beaten in 46 s without a death.
-- **2026-12-28** Minecraft: the first game from an empty inventory to a dead Ender Dragon, with help from the LLM.
 
-All 152 dispatches, per-level results and recordings: [the ladder site](https://SMU-DIGA.github.io/rsi-game-speedrun-programme/en/).
+All 154 dispatches, per-level results and recordings: [the ladder site](https://SMU-DIGA.github.io/rsi-game-speedrun-programme/en/).
 
 ## What is here
 
