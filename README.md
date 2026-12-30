@@ -19,6 +19,7 @@ An LLM writes a program that plays a game from the screen with keyboard and mous
 
 ## Latest
 
+- 🔴 **Sekiro**: fighting the **final boss** now: Emma and Isshin Ashina. _(live since 12-31)_
 - 🔴 **Minecraft**: the first test of three games in a row **was not passed**. Two of the three did not clear and were stopped after 32 and 37 in-game hours, with 16 and 21 deaths; the third is still running, for the record only. Three practice games also run, all from an empty inventory, and the program is updated when a problem turns up. In two of them the LLM led the player directly for a stretch when it was stuck, so those two do not count as the program alone. _(live since 12-30 21:15)_
 - **2026-12-31** Sekiro: the Guardian Ape beaten in fight number 524, in 230 seconds, without a death.
 - **2026-12-30** Stardew Valley: in the first practice save for the Mines speedrun the program reached floor 50.
