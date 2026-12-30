@@ -1,4 +1,4 @@
-# <img src="logos/emblem.svg" width="46" align="absmiddle" alt=""> Recursive Self-Improvement for Game Speedrun
+# <img src="logos/emblem.svg" width="46" align="absmiddle" alt=""> Recursive Self-Improvement for Game Speedrunning
 
 **[Live ladder and videos](https://SMU-DIGA.github.io/rsi-game-speedrun-programme/en/)** · [中文](https://SMU-DIGA.github.io/rsi-game-speedrun-programme/) · Contact: [xrwang@smu.edu.sg](mailto:xrwang@smu.edu.sg)
 
@@ -6,7 +6,7 @@ An LLM writes a program that plays a game from the screen with keyboard and mous
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="ladder.en.dark.svg">
-  <img alt="Recursive Self-Improvement for Game Speedrun · Ladder" src="ladder.en.svg">
+  <img alt="Recursive Self-Improvement for Game Speedrunning · Ladder" src="ladder.en.svg">
 </picture>
 
 | Rung | Game | | Segments | Cleared |
