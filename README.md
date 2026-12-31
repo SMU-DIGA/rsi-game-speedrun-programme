@@ -11,7 +11,7 @@ An LLM writes a program that plays a game from the screen with keyboard and mous
 
 | Rung | Game | | Segments | Cleared |
 |---|---|---|---|---|
-| 05 | Sekiro: Shadows Die Twice | real time on Windows | 33 | 32 |
+| 05 | Sekiro: Shadows Die Twice | real time on Windows | 34 | 33 |
 | 04 | Minecraft | survival | 13 | 7 (dragon from nothing: once, with help from the LLM) |
 | 03 | Stardew Valley | 1.6 · real time on Windows | 31 | 31 |
 | 02 | Celeste Classic | PICO-8 | 31 | 31 (average pass rate 100%) |
@@ -21,14 +21,14 @@ An LLM writes a program that plays a game from the screen with keyboard and mous
 
 - 🔴 **Sekiro**: fighting the **final boss** now: Emma and Isshin Ashina. _(live since 12-31)_
 - 🔴 **Minecraft**: the first test of three games in a row **was not passed**. Two of the three did not clear and were stopped after 32 and 37 in-game hours, with 16 and 21 deaths; the third is still running, for the record only. Three practice games also run, all from an empty inventory, and the program is updated when a problem turns up. In two of them the LLM led the player directly for a stretch when it was stuck, so those two do not count as the program alone. _(live since 12-30 21:15)_
+- **2026-12-31** Sekiro: Lone Shadow Vilehand beaten, and the castle top reached with full health.
 - **2026-12-31** Sekiro: the Guardian Ape beaten in fight number 524, in 230 seconds, without a death.
 - **2026-12-30** Stardew Valley: in the first practice save for the Mines speedrun the program reached floor 50.
 - **2026-12-30** Minecraft: the first test of three games in a row was not passed.
 - **2026-12-29** Stardew Valley: one version of the program reached volcano floor 10 on five new days in a row.
 - **2026-12-29** Sekiro: the Corrupted Monk's illusion in Mibu Village beaten in the thirty-second fight.
-- **2026-12-29** Stardew Valley: one version of the program reached volcano floor 10 on three new days in a row, one of them on the first try.
 
-All 155 dispatches, per-level results and recordings: [the ladder site](https://SMU-DIGA.github.io/rsi-game-speedrun-programme/en/).
+All 156 dispatches, per-level results and recordings: [the ladder site](https://SMU-DIGA.github.io/rsi-game-speedrun-programme/en/).
 
 ## What is here
 
