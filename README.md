@@ -21,14 +21,14 @@ An LLM writes a program that plays a game from the screen with keyboard and mous
 
 - 🔴 **Sekiro**: fighting the **final boss** now: Emma and Isshin Ashina. _(live since 12-31)_
 - 🔴 **Minecraft**: the first test of three games in a row **was not passed**. Two of the three did not clear and were stopped after 32 and 37 in-game hours, with 16 and 21 deaths; the third is still running, for the record only. Three practice games also run, all from an empty inventory, and the program is updated when a problem turns up. In two of them the LLM led the player directly for a stretch when it was stuck, so those two do not count as the program alone. _(live since 12-30 21:15)_
+- **2027-01-01** Stardew Valley: for the first time the program went from a new save to floor 50 of the Mines on one unchanged code, in 5 h 48 min.
 - **2026-12-31** Sekiro: Lone Shadow Vilehand beaten, and the castle top reached with full health.
 - **2026-12-31** Sekiro: the Guardian Ape beaten in fight number 524, in 230 seconds, without a death.
 - **2026-12-30** Stardew Valley: in the first practice save for the Mines speedrun the program reached floor 50.
 - **2026-12-30** Minecraft: the first test of three games in a row was not passed.
 - **2026-12-29** Stardew Valley: one version of the program reached volcano floor 10 on five new days in a row.
-- **2026-12-29** Sekiro: the Corrupted Monk's illusion in Mibu Village beaten in the thirty-second fight.
 
-All 156 dispatches, per-level results and recordings: [the ladder site](https://SMU-DIGA.github.io/rsi-game-speedrun-programme/en/).
+All 157 dispatches, per-level results and recordings: [the ladder site](https://SMU-DIGA.github.io/rsi-game-speedrun-programme/en/).
 
 ## What is here
 
